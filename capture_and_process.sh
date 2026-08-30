@@ -6,7 +6,7 @@
 #   ISP=/path/to/isp ./capture_and_process.sh      ISP built somewhere else
 #
 # SIMPLEST SETUP:
-# Build ./capture here; the ISP in a dir ../isp
+# Build ./capture here; the ISP in a dir ../isp: https://github.com/MajesticGreenBean/isp
 # needs:
 # ../isp/black_packed000.raw
 

@@ -6,10 +6,15 @@ Basically a very dumb-down `rpicam-still`. Wrote it for myself.
 Streams RAW10 Bayer through an mmap'd DMA buffer pool, and writes a frame.
 Also do configuration, so a dumb-down `v4l2-ctl` also.
 
+![](docs/img/cover.jpg)
+
+*All you need: a Pi 4, the Camera Module 2 on the end of a CSI ribbon ... and a rubber band :P.*
+
 ## Requirement
 
 * Needs membership of the `video` group, or `sudo`.
 * C++ compiler and runtime.
+* My Pi was flashed with 6.12.
 
 ## Build and run
 
@@ -24,7 +29,7 @@ g++ -std=c++20 -Wall -Wextra -Wpedantic -Wconversion -Werror my_capture.cpp -o c
 ./capture --size 640x480 --hflip 1 --vflip 1
 ```
 
-Capture and develop in one go, if the [ISP](../new_isp/) is built next door:
+Capture and develop in one go, if the [ISP](https://github.com/MajesticGreenBean/isp) is built next door:
 
 ```bash
 ./capture_and_process.sh              # capture 1 frame, run it through the ISP
